@@ -88,4 +88,4 @@ licensed under the MIT License; see `LICENSE`.
 
 ## Author
 
-[devolopereph](https://github.com/devolopereph)
+[Ephe](https://github.com/ephe-ai)
