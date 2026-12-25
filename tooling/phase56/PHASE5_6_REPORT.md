@@ -31,7 +31,7 @@ the complete Flutter suite.
 - `e49db96` — fix: scope attribution scans to commit messages
 
 All author/committer identities are `devolopereph`. Published at
-https://github.com/devolopereph/ephtodo.
+https://github.com/ephe-ai/ephtodo.
 
 ## Remaining packaging note
 
